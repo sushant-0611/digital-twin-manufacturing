@@ -1,0 +1,28 @@
+{
+  "task": "regression",
+  "target": "Predicted Defective Units per 100",
+  "model": "Polynomial Ridge Regression (degree 2)",
+  "n_samples": 500,
+  "n_train": 400,
+  "n_test": 100,
+  "r2": 0.704,
+  "mae": 2.61,
+  "rmse": 3.12,
+  "features": [
+    {
+      "name": "temperature",
+      "label": "Temperature",
+      "type": "number",
+      "min": 30,
+      "max": 120
+    }
+  ],
+  "importances": [
+    {
+      "name": "temperature",
+      "label": "Temperature",
+      "importance": 1.0
+    }
+  ],
+  "dataset": "synthetic domain data generated from the specification"
+}
